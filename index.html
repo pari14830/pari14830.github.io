@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pariya Lakani Portfolio</title>
+<meta name="description" content="Pariya Lakani, Data Analyst in Berlin: 8 years of operations and quality analytics, plus SQL, Python, Tableau, Power BI and AI projects.">
+<style>
+@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:300;font-display:swap;src:url(fonts/hanken-grotesk-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/hanken-grotesk-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/hanken-grotesk-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/hanken-grotesk-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/hanken-grotesk-latin-700-normal.woff2) format('woff2')}
+</style>
+<style>
+/* VOICE: calm, precise, confident; a reviewer's report, not a sales page
+   IDEA: an analyst's findings plate: the answer first, then the evidence
+   PICTURE: her own Olist finding drawn large: complaint types split on-time vs late
+   COLOUR and TYPE: deep sea ground, sky for "on time", signal pink for "late"; Hanken Grotesk 300 large + 400/600
+   LAYOUT: three strips on one axis (name and claim, the finding, the numbers), then experience, projects, skills, contact */
+:root{color-scheme:dark;--bg:#0a2540;--bg2:#0e2d4d;--panel:#123559;--line:rgba(143,211,255,.18);--ink:#ffffff;--muted:#b9cde0;--sky:#8fd3ff;--pink:#ff5c8a}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk",system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:var(--sky)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(36px,5vw,72px)}
+h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:300}
+h3{font-size:20px;font-weight:600;line-height:1.25}
+p{margin:0}
+.kicker{color:var(--sky);font-size:14px;font-weight:600}
+.lead{color:var(--muted);font-size:17px;max-width:62ch}
+
+/* nav */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(10,37,64,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+.brand{color:var(--ink);text-decoration:none;font-weight:600;font-size:18px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:15px;padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{color:var(--ink)}
+nav a[aria-current=page]{color:var(--bg);background:var(--sky);font-weight:600}
+@media (max-width:760px){header .wrap{padding-block:8px}nav{width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}nav a{flex:none;font-size:14px;padding:8px 12px}}
+.tab[hidden]{display:none!important}
+
+/* buttons */
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font:600 15px/1 inherit;text-decoration:none;border:1px solid var(--sky);color:var(--bg);background:var(--sky);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--sky)}
+
+/* strip 1: name and claim */
+.hero{padding-block:clamp(48px,7vw,104px) clamp(28px,4vw,48px)}
+.hero .status{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--sky);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+.hero .status i{width:8px;height:8px;border-radius:50%;background:var(--pink)}
+.hero h1{font-weight:300;font-size:clamp(36px,4.8vw,60px);letter-spacing:-.02em;margin-top:22px;max-width:18ch}
+.hero .role{margin-top:16px;font-size:18px;color:var(--ink);font-weight:500}
+.hero .lead{margin-top:14px}
+.hero .btns{margin-top:28px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:8px 24px}
+.panel .stat{padding:18px 0;border-top:1px solid var(--line)}
+.panel .stat:first-child{border-top:0}
+
+/* strip 2: the finding */
+.finding{background:var(--bg2);border-block:1px solid var(--line)}
+.finding .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+@media (max-width:860px){.finding .head{grid-template-columns:minmax(0,1fr)}}
+.finding h2{margin-top:8px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-top:24px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend b{width:14px;height:14px;border-radius:3px;display:inline-block}
+.chart{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+.row{display:grid;grid-template-columns:200px minmax(0,1fr) 64px;gap:14px;align-items:center}
+.row .k{font-size:15px;color:var(--ink)}
+.row .n{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted);font-size:15px;white-space:nowrap}
+.track{height:26px;display:flex;border-radius:4px;overflow:hidden;background:rgba(255,255,255,.04)}
+.track .on{background:var(--sky)}
+.track .late{background:var(--pink)}
+@media (max-width:560px){.row{grid-template-columns:minmax(0,1fr) 56px}.row .k{grid-column:1/-1}.row .track{grid-column:1}}
+.note{font-size:13px;color:var(--muted);margin-top:16px}
+
+/* strip 3: numbers */
+.stat{padding:18px 0}
+.stat b{display:block;font-weight:300;font-size:clamp(32px,4vw,48px);line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stat span{display:block;margin-top:8px;color:var(--muted);font-size:15px;line-height:1.4}
+
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:18px}
+@media (max-width:860px){.pillars{grid-template-columns:minmax(0,1fr)}}
+.pillar{border-top:2px solid var(--pink);padding-top:16px}
+.pillar p{color:var(--muted);margin-top:8px;font-size:15px}
+/* about */
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px)}
+@media (max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.about p+p{margin-top:16px}
+.portrait{display:block;width:100%;max-width:320px;height:auto;border-radius:16px;margin-top:28px;border:1px solid var(--line)}
+.about p{color:var(--muted);max-width:66ch}
+.about p strong{color:var(--ink);font-weight:600}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 22px;margin-top:26px;font-size:15px}
+.facts dt{color:var(--sky);font-weight:600}
+.facts dd{margin:0}
+
+/* experience */
+.job{display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px;padding-block:28px;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0}
+@media (max-width:760px){.job{grid-template-columns:minmax(0,1fr);gap:8px}}
+.when{color:var(--sky);font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.org{color:var(--muted);font-size:15px;margin-top:6px}
+.plain{margin-top:12px;font-size:16px;color:var(--ink);background:rgba(143,211,255,.08);border-radius:8px;padding:10px 14px}
+.job ul{margin:14px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:8px;color:var(--muted)}
+.job li::marker{color:var(--pink)}
+.job li b{color:var(--ink);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tag{font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.ladder{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}
+.ladder span{display:inline-flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-weight:600;font-size:15px}
+.ladder span:last-of-type{border-color:var(--sky);color:var(--sky)}
+.ladder small{font-weight:400;color:var(--muted);font-size:13px}
+.ladder i{font-style:normal;color:var(--pink)}
+.where{color:var(--muted);font-size:14px;margin-top:4px}
+.job h4{margin:22px 0 0;font-size:15px;font-weight:600;color:var(--sky)}
+.job h4+ul{margin-top:8px}
+.wins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+@media (max-width:700px){.wins{grid-template-columns:minmax(0,1fr)}}
+.wins div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
+.wins b{display:block;font-weight:300;font-size:30px;line-height:1.1;color:var(--ink)}
+.wins span{display:block;margin-top:6px;font-size:14px;color:var(--muted);line-height:1.4}
+.award{margin-top:14px;font-size:15px;color:var(--ink);border-left:3px solid var(--pink);padding:4px 0 4px 14px}
+
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
+@media (max-width:860px){.projects{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.card.feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr);gap:0;padding:0;overflow:hidden}
+.card.feature .body{padding:28px;display:flex;flex-direction:column;gap:14px}
+.card.feature dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px}
+@media (max-width:760px){.card.feature dl{grid-template-columns:minmax(0,1fr)}}
+.figs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1px;background:var(--line)}
+@media (max-width:760px){.figs{grid-template-columns:minmax(0,1fr)}}
+.card figure{margin:0;background:#f2f2f2;display:flex;flex-direction:column}
+.card figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top left}
+.card figure img.fit{object-fit:contain;background:#f7f5f1}
+.card .shot{margin:-24px -24px 4px;border-bottom:1px solid var(--line)}
+@media (max-width:860px){.card.feature .body{padding:24px}}
+.meta{font-size:14px;color:var(--sky)}
+.card dl{margin:0;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.card dt{font-weight:600;color:var(--ink)}
+.card dd{margin:2px 0 0;color:var(--muted)}
+.card dd strong{color:var(--ink);font-weight:600}
+.card .result{background:rgba(255,92,138,.08);border-left:3px solid var(--pink);border-radius:6px;padding:10px 12px}
+.card .result dd{color:var(--ink)}
+.card .rec dt{color:var(--sky)}
+.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:auto;padding-top:4px;font-weight:600;font-size:15px}
+.links a{text-decoration:none;padding-block:10px}
+.links a:hover{text-decoration:underline}
+figcaption{font-size:13px;color:#333;padding:8px 12px}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;margin-top:28px}
+@media (max-width:860px){.skills{grid-template-columns:minmax(0,1fr)}}
+.sk{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.sk h3{font-size:17px}
+.sk .used{font-size:13px;color:var(--sky);margin:4px 0 12px}
+.sk .tags{margin-top:0}
+.sk.next{background:transparent;border-style:dashed}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+@media (max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+.cols ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.cols li span{display:block;color:var(--muted);font-size:14px}
+
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px;margin-top:24px}
+.cert{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.cert .who{font-size:13px;color:var(--sky)}
+.cert b{font-weight:600;line-height:1.35}
+.cert p{color:var(--muted);font-size:14px}
+.cimg{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:8px;margin-bottom:8px}
+.cert.wide{grid-column:1/-1}
+.badges{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.badges img{height:96px;width:auto;background:#fff;border-radius:8px;padding:6px}
+.cert.big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px;align-items:center}
+.cert.big img{display:block;width:100%;height:auto;border-radius:8px}
+.cert.big>div{display:flex;flex-direction:column;gap:6px}
+@media (max-width:760px){.cert.big{grid-template-columns:minmax(0,1fr)}}
+/* contact */
+.contact{background:var(--bg2);border-top:1px solid var(--line)}
+.mail{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:24px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;max-width:520px}
+.mail span{font-size:16px;overflow-wrap:anywhere;flex:1 1 220px}
+.clinks{display:flex;flex-direction:column}
+.clinks a{display:flex;justify-content:space-between;gap:12px;padding:16px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:500}
+.clinks a span{color:var(--muted);font-weight:400;overflow-wrap:anywhere;text-align:right}
+footer{padding-block:24px;color:var(--muted);font-size:14px}
+footer a{color:inherit;text-underline-offset:3px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#home">Pariya Lakani</a>
+    <nav aria-label="Sections" class="tabs">
+      <a href="#home">Home</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills &amp; certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="tab" id="home">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+      <span class="status"><i></i>Open to Data Analyst roles · Berlin, Potsdam or remote in Germany</span>
+      <h1>Data Analyst with 8 years of turning operations data into decisions.</h1>
+      <p class="role">Operations, quality and risk analytics · SQL · Python · Tableau · Power BI</p>
+      <p class="lead">I find out why KPIs move (accuracy, fraud, delivery times, customer reviews) and turn the answer into actions teams can take. More than eight years in operations, now with SQL, Python, dashboards and AI tools.</p>
+      <div class="btns">
+        <a class="btn" href="#projects">See my projects</a>
+        <a class="btn ghost" href="cv/Pariya_Lakani_CV.pdf" target="_blank" rel="noopener" download>Download CV</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+      </div>
+      <div class="panel" aria-label="Key numbers">
+        <div class="stat"><b>8+</b><span>years in Trust &amp; Safety, 7 as a Quality Analyst</span></div>
+        <div class="stat"><b>170+</b><span>reviewers' accuracy monitored against a 98% target</span></div>
+        <div class="stat"><b>500–1k</b><span>quality audits per week, incl. fraud and scams</span></div>
+        <div class="stat"><b>8,760</b><span>customer reviews classified with an LLM in my latest project</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bring band" aria-labelledby="bring-title" style="border-top:1px solid var(--line)">
+    <div class="wrap">
+      <p class="kicker" id="bring-title">What I bring</p>
+      <div class="pillars">
+        <div class="pillar"><h3>Business-first analysis</h3><p>I start from the question a team needs answered and end with a recommendation, not just a chart. In my last role my analysis of a policy gap led to a guideline change that brought accuracy back to target.</p></div>
+        <div class="pillar"><h3>A data-quality instinct</h3><p>Seven years of auditing 500 to 1,000 decisions a week taught me to check what is wrong in data before trusting it, and to say clearly what the data cannot show.</p></div>
+        <div class="pillar"><h3>Clear communication</h3><p>I presented bi-weekly business reviews to management and coached 170+ people with their own KPI data. I explain numbers so that people act on them.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="finding band" aria-labelledby="finding-title">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="kicker">Featured finding · Olist e-commerce, 8,760 negative reviews</p>
+          <h2 id="finding-title">Two thirds of bad reviews came from orders that arrived on time.</h2>
+        </div>
+        <p class="lead">Late delivery was the strongest single driver: 62.4% of late orders got a negative review vs. 8.7% of on-time orders. But most orders arrive on time, so I classified the review comments to find what the rest are about. On-time complaints were mostly product problems, and one group pointed to unreliable tracking.</p>
+      </div>
+      <div class="legend" aria-hidden="true"><span><b style="background:var(--sky)"></b>On-time orders</span><span><b style="background:var(--pink)"></b>Late orders</span></div>
+      <div class="chart" id="chart" role="img" aria-label="Negative reviews by complaint type, split into on-time and late orders"></div>
+      <p class="note">Counts of negative reviews by complaint type, from LLM classification of Portuguese comments. On-time shares rounded. "Never arrived": 764 of these were on orders marked delivered on time, and 96% of those reviews were written after the recorded delivery date.</p>
+    </div>
+  </section>
+
+  <section id="about" class="band about" style="border-top:1px solid var(--line)">
+    <div class="wrap two">
+      <div>
+        <p class="kicker">About</p>
+        <h2 style="margin-top:8px">From quality assurance to data analytics</h2>
+        <img class="portrait" src="img/pariya.jpg" alt="Portrait of Pariya Lakani" loading="lazy">
+      </div>
+      <div>
+        <p><strong>Who I am.</strong> For 8 years I worked in Trust &amp; Safety operations at TP (formerly Majorel / Arvato) in Berlin, the teams that review content and accounts for a global social media platform. I moved from content moderator to subject matter expert to quality analyst. As a quality analyst I measured and improved the accuracy of decisions made by 170+ people: tracking KPIs, finding why accuracy dropped, and presenting the fixes to management.</p>
+        <p><strong>Why data analytics.</strong> The part of my job I enjoyed most was the analysis: finding the pattern behind a number and convincing people with evidence. In 2026 I completed a full-time data analytics programme in Berlin to do this with professional tools: SQL, Python, statistics, machine learning, Tableau and Power BI.</p>
+        <p><strong>What I'm looking for.</strong> A Data Analyst role in operations, quality, risk or customer analytics, where knowing how operations really work is an advantage. Berlin or remote in Germany.</p>
+        <dl class="facts">
+          <dt>Based in</dt><dd>Berlin, Germany</dd>
+          <dt>Looking for</dt><dd>Data Analyst: operations, quality, risk or customer analytics</dd>
+          <dt>Languages</dt><dd>English (fluent) · German (B1–B2) · Persian (native)</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+</div>
+  <section id="experience" class="tab band">
+    <div class="wrap">
+      <p class="kicker">Experience</p>
+      <h2 style="margin-top:8px">8+ years with data in operations</h2>
+
+      <p class="ladder" aria-label="Career progression"><span>Content Moderator<small>2017</small></span><i>→</i><span>Subject Matter Expert<small>2018</small></span><i>→</i><span>Quality Analyst<small>2019–2026</small></span></p>
+
+      <article class="job" style="margin-top:8px">
+        <div><p class="when">Jul 2019 – Oct 2026</p><p class="where">7 years 4 months</p></div>
+        <div>
+          <h3>Quality Analyst / Quality Assurance Analyst</h3>
+          <p class="org">TP (Teleperformance; formerly Majorel / Arvato), Berlin · Trust &amp; Safety for a major global social media platform</p>
+          <p class="plain">In short: I used KPI data to measure and improve the accuracy of decisions made by 170+ content reviewers, found the causes when quality dropped, and reported to management.</p>
+          <div class="wins">
+            <div><b>98%</b><span>accuracy target restored after my analysis led to a guideline change</span></div>
+            <div><b>Top</b><span>Persian market team, consistently top for accuracy and productivity among the project's markets</span></div>
+            <div><b>Org-wide</b><span>roll-out of my trend-escalation idea (OneMind award, 2021)</span></div>
+          </div>
+          <h4>Analysis and reporting</h4>
+          <ul>
+            <li>Analysed weekly and monthly quality KPIs (<b>accuracy, precision, recall, AHT</b>) by reviewer, policy area and market in Excel and Google Sheets (pivot tables), using data exported from Tableau and Power BI dashboards.</li>
+            <li>Ran <b>root-cause analysis</b> on accuracy gaps; quantified the impact of a policy gap that caused repeated errors and presented it to the policy team, which updated the guideline.</li>
+            <li>Presented <b>bi-weekly business reviews</b> to management on KPI trends, root causes and next actions; prepared weekly KPI reports.</li>
+            <li>Spotted <b>tool bugs</b> from unusual patterns in the data and reported them to the responsible teams.</li>
+          </ul>
+          <h4>Fraud, scams and identity verification</h4>
+          <ul>
+            <li>Audited <b>500–1,000 review and AI model decisions per week</b> against policy, including fraud and scam cases such as job scams and gambling.</li>
+            <li>2025–2026: trained on and audited <b>identity verification</b> decisions: spotting edited or fake ID documents, matching the ID photo to the user's photo or selfie, and checking name and date of birth.</li>
+          </ul>
+          <h4>Stakeholders and coaching</h4>
+          <ul>
+            <li>Gave reviewers structured feedback and coaching; monitored <b>new hires' quality data</b> in production to catch error patterns early.</li>
+            <li>Co-created readiness tests for new reviewers; discussed policy gaps and unclear cases with the client and external vendor teams.</li>
+          </ul>
+          <div class="tags"><span class="tag">KPI reporting</span><span class="tag">Root-cause analysis</span><span class="tag">Fraud review</span><span class="tag">Identity verification</span><span class="tag">AI output evaluation</span><span class="tag">Excel / pivot tables</span><span class="tag">Tableau</span><span class="tag">Power BI</span><span class="tag">Stakeholder reporting</span></div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div><p class="when">Jun 2018 – Jun 2019</p></div>
+        <div>
+          <h3>Subject Matter Expert</h3>
+          <p class="org">Majorel (formerly Arvato), Berlin</p>
+          <ul>
+            <li>The go-to expert for complex and escalated policy decisions.</li>
+            <li>Monitored trends in reviewed cases and reported recurring problems for process and client improvements; ran knowledge tests.</li>
+            <li>Ran 2-week onboarding for new reviewers, plus 1:1 coaching and calibration sessions based on QA data; led policy update sessions.</li>
+          </ul>
+          <div class="tags"><span class="tag">Trend monitoring</span><span class="tag">Coaching</span><span class="tag">Training</span></div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div><p class="when">Sep 2017 – Jun 2018</p></div>
+        <div>
+          <h3>Content Moderator</h3>
+          <p class="org">Via staffing agency, then Arvato, Berlin</p>
+          <ul>
+            <li>Reviewed and labelled user-reported content against policy, including fraud, deception and child safety, and escalated cases by procedure.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects" class="tab band">
+    <div class="wrap">
+      <p class="kicker">Projects</p>
+      <h2 style="margin-top:8px">Data analysis case studies</h2>
+      <p class="lead" style="margin-top:12px">Each project starts with a business question and ends with a recommendation. Code, data notes and limitations are on GitHub.</p>
+      <div class="projects">
+
+        <article class="card feature">
+          <div class="figs">
+          <figure>
+            <img src="img/olist-dashboard.jpg" alt="Power BI dashboard: Olist Marketplace, Delivery or Product? Key metrics, negative reviews by delay, complaint categories on-time vs late, phantom deliveries, product categories and a map of late deliveries by state" loading="lazy">
+            <figcaption>Power BI dashboard</figcaption>
+          </figure>
+          <figure>
+            <img src="img/olist-agent.jpg" alt="Olist Review Insight app, Ask the agent tab: the agent answers which complaint types are most common, with counts and a recommendation" loading="lazy">
+            <figcaption>Streamlit app: the review agent</figcaption>
+          </figure>
+          </div>
+          <div class="body">
+            <p class="meta">E-commerce · individual project · Nov 2026</p>
+            <h3>Olist: why do customers leave bad reviews?</h3>
+            <dl>
+              <div class="result"><dt>Result</dt><dd><strong>Late orders: 62.4% negative vs. 8.7% on time.</strong> But 66% of negative reviews came from on-time orders, mostly wrong items, misleading descriptions and damage. <strong>764 orders marked delivered on time</strong> had "never arrived" complaints, 96% of them written after the recorded delivery date: an audit case for tracking.</dd></div>
+                <div class="rec"><dt>Recommendation</dt><dd>Cut delays over 3 days, send review requests only after delivery, audit the 764 "phantom" orders, and tighten seller listing checks for on-time product complaints.</dd></div>
+              <div><dt>Question</dt><dd>A Brazilian marketplace wants fewer negative reviews. Should it invest in logistics, sellers or product moderation first?</dd></div>
+              <div><dt>What I did</dt><dd>Joined 94,563 orders in MySQL, tested drivers in Python, built Power BI and Tableau dashboards and a risk model, then classified 8,760 Portuguese review comments with an LLM and built a semantic-search agent over them.</dd></div>
+              <div><dt>Limitation</dt><dd>Classification checked on 18 hand-translated samples (18/18 correct): a sanity check, not production scale. Results show associations, not causes.</dd></div>
+            </dl>
+            <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">scikit-learn</span><span class="tag">LLM classification</span><span class="tag">RAG</span><span class="tag">Streamlit</span></div>
+            <div class="links"><a href="https://olist-review-risk.streamlit.app/" target="_blank" rel="noopener">Live app ↗</a><a href="https://github.com/pari14830/olist-delivery-or-product" target="_blank" rel="noopener">GitHub ↗</a><a href="https://public.tableau.com/app/profile/pariya.lakani/viz/OlistDeliveryorProduct/OlistReviewDrivers" target="_blank" rel="noopener">Tableau ↗</a><a href="https://docs.google.com/presentation/d/1OF0nHpQpWr25vTvT1eq82PX9uPbVCe7e/edit?usp=sharing" target="_blank" rel="noopener">Slides ↗</a></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure class="shot"><img class="fit" src="img/fraud.jpg" alt="Confusion matrix of the Decision Tree on 200,000 test transactions: 182,517 true negatives, 2 false positives, 0 false negatives, 17,481 true positives" loading="lazy"><figcaption>Confusion matrix, best model</figcaption></figure>
+          <p class="meta">Fraud · machine learning · Oct 2026</p>
+          <h3>Credit card fraud detection</h3>
+          <dl>
+            <div class="result"><dt>Result</dt><dd><strong>Online orders: 12.7% fraud vs. 1.3% in store.</strong> Oversampling raised Logistic Regression's recall from 42% to 93% while precision fell from 91% to 55%.</dd></div>
+                <div class="rec"><dt>Recommendation</dt><dd>Prioritise online, no-PIN purchases far above a customer's usual amount, and test the model on real, non-synthetic data before using it.</dd></div>
+            <div><dt>Question</dt><dd>Which transaction signals point to fraud, and which model catches it best?</dd></div>
+            <div><dt>What I did</dt><dd>Compared 7 classification models on 1,000,000 transactions (8.7% fraud) with a stratified split, judged by precision, recall and F1.</dd></div>
+            <div><dt>Limitation</dt><dd>Near-perfect tree scores suggest the dataset is likely synthetic.</dd></div>
+          </dl>
+          <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Imbalanced data</span></div>
+          <div class="links"><a href="https://github.com/pari14830/credit-card-fraud-detection-ml" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+
+        <article class="card">
+          <figure class="shot"><img src="img/vanguard.jpg" alt="Vanguard A/B test Tableau dashboard: completion 69.29% vs 65.58%, lift +3.71 points, target gap -1.29, funnel, time per step, error rate and completion by age" loading="lazy"><figcaption>Tableau executive dashboard</figcaption></figure>
+          <p class="meta">Finance · A/B test · team of 3 · Oct 2026</p>
+          <h3>Did Vanguard's new online process work?</h3>
+          <dl>
+            <div class="result"><dt>Result</dt><dd><strong>Completion rose from 65.6% to 69.3% (p &lt; 0.001)</strong> but missed the 5-point cost threshold. Recommended fixing step 1 and a longer test.</dd></div>
+                <div class="rec"><dt>Recommendation</dt><dd>Fix step 1, where clients slowed down and went back most, then run a longer test before a full roll-out.</dd></div>
+            <div><dt>Question</dt><dd>Did a redesigned 5-step process raise completion enough to justify its cost?</dd></div>
+            <div><dt>My part</dt><dd>Built the cleaning pipeline (317,135 web events, 50,488 clients), flagged a data-quality issue, <strong>tested the completion rate with a chi-square test</strong>, checked the experiment's fairness with chi-square and t-tests, and built Tableau charts.</dd></div>
+          </dl>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Hypothesis testing</span><span class="tag">Tableau</span></div>
+          <div class="links"><a href="https://github.com/pari14830/vanguard-ab-test" target="_blank" rel="noopener">GitHub ↗</a><a href="https://public.tableau.com/app/profile/pariya.lakani/viz/vanguard_dashboard_final/vanguard_executive_dashboard" target="_blank" rel="noopener">Tableau ↗</a></div>
+        </article>
+
+        <article class="card">
+          <figure class="shot"><img src="img/vibe-app.jpg" alt="Vibe Finder Streamlit app, Discover tab: a chosen song, the explanation of its vibe and a chart comparing its audio features with the cluster" loading="lazy"><figcaption>Streamlit app: Discover tab</figcaption></figure>
+          <p class="meta">Music · clustering · Nov 2026</p>
+          <h3>Vibe Finder: songs that sound alike</h3>
+          <dl>
+            <div class="result"><dt>Result</dt><dd><strong>39% of recommendations match the genre vs. 8% for random picks</strong>, about 5× better, although the model never saw genre.</dd></div>
+                <div class="rec"><dt>Recommendation</dt><dd>Offer sound-based recommendations next to taste-based ones; next step is to combine both signals.</dd></div>
+            <div><dt>Question</dt><dd>A music platform recommends by user taste. Can it also recommend songs by how they sound?</dd></div>
+            <div><dt>What I did</dt><dd>Scraped the Billboard Hot 100, collected 9 audio features for 1,365 songs via the Deezer and ReccoBeats APIs, compared K-Means, agglomerative clustering and DBSCAN, and built a Streamlit app.</dd></div>
+            <div><dt>Limitation</dt><dd>Metrics favour 3 clusters, but 3 groups are too broad to recommend from, so 7 was a business choice.</dd></div>
+          </dl>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Web scraping</span><span class="tag">APIs</span><span class="tag">scikit-learn</span><span class="tag">Streamlit</span></div>
+          <div class="links"><a href="https://vibe-finder.streamlit.app/" target="_blank" rel="noopener">Live app ↗</a><a href="https://github.com/pari14830/vibe-finder-song-recommender" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+
+        <article class="card">
+          <figure class="shot"><img class="fit" src="img/youtube.jpg" alt="Bar chart: average engagement rate by YouTube category for trending videos in Germany, 2020 to 2024. Comedy, Music and Gaming highest; Sports and News and Politics lowest" loading="lazy"><figcaption>Engagement rate by category, trending videos 2020–2024</figcaption></figure>
+          <p class="meta">Media · API · pair project · Sep – Oct 2026</p>
+          <h3>What drives YouTube engagement in Germany?</h3>
+          <dl>
+            <div class="result"><dt>Result</dt><dd><strong>Clickbait titles got 44% fewer median views</strong>; Shorts had lower like-rates than longer videos (1.74% vs. 2.68%).</dd></div>
+            <div><dt>Question</dt><dd>What drives likes and comments on trending videos in Germany: length, category, publish time or clickbait titles?</dd></div>
+              <div><dt>My part</dt><dd>Collected trending videos from the YouTube API with pagination, cleaned them in Python (ISO 8601 durations, UTC to Berlin time, hidden likes kept as missing), and tested two of the four hypotheses: video length (Shorts) and clickbait titles.</dd></div>
+          </dl>
+          <div class="tags"><span class="tag">Python</span><span class="tag">REST API</span><span class="tag">pandas</span></div>
+          <div class="links"><a href="https://github.com/pari14830/youtube-analytics-audience-engagement" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="tab band">
+    <div class="wrap">
+      <p class="kicker">Skills &amp; certificates</p>
+      <h2 style="margin-top:8px">Toolkit</h2>
+      <div class="skills">
+        <div class="sk"><h3>Analysis &amp; statistics</h3><p class="used">Used in: Olist, Vanguard, YouTube</p><div class="tags"><span class="tag">KPI reporting</span><span class="tag">Root-cause analysis</span><span class="tag">Exploratory data analysis</span><span class="tag">Univariate and bivariate analysis</span><span class="tag">Correlation analysis</span><span class="tag">Hypothesis testing (chi-square, t-tests)</span><span class="tag">Effect size (Cramér's V)</span><span class="tag">A/B testing</span><span class="tag">Probability basics</span></div></div>
+        <div class="sk"><h3>SQL</h3><p class="used">Used in: Olist, Vanguard</p><div class="tags"><span class="tag">MySQL</span><span class="tag">SQLite</span><span class="tag">Joins</span><span class="tag">Aggregations</span><span class="tag">Subqueries</span><span class="tag">CTEs</span><span class="tag">Temp tables and views</span><span class="tag">Window functions</span><span class="tag">SQL from Python (SQLAlchemy)</span></div></div>
+        <div class="sk"><h3>Python &amp; data wrangling</h3><p class="used">Used in: All projects</p><div class="tags"><span class="tag">pandas</span><span class="tag">NumPy</span><span class="tag">Data cleaning</span><span class="tag">Merging and reshaping data</span><span class="tag">Aggregation</span><span class="tag">REST APIs with pagination</span><span class="tag">Web scraping</span><span class="tag">Jupyter</span></div></div>
+        <div class="sk"><h3>Machine learning</h3><p class="used">Used in: Olist, Fraud, Vibe Finder</p><div class="tags"><span class="tag">Classification</span><span class="tag">Feature engineering</span><span class="tag">Imbalanced data (class weights, oversampling)</span><span class="tag">Precision, recall, F1</span><span class="tag">Hyperparameter tuning</span><span class="tag">Ensembles (Random Forest, Gradient Boosting)</span><span class="tag">Clustering (K-Means, DBSCAN, agglomerative)</span><span class="tag">scikit-learn</span></div></div>
+        <div class="sk"><h3>AI &amp; LLMs</h3><p class="used">Used in: Olist</p><div class="tags"><span class="tag">LLM classification with structured output (Pydantic)</span><span class="tag">Semantic search (RAG) with Sentence Transformers and Chroma</span><span class="tag">AI agents with tool calling</span><span class="tag">Prompt design</span></div></div>
+        <div class="sk"><h3>Visualisation &amp; storytelling</h3><p class="used">Used in: Olist, Vanguard, Vibe Finder</p><div class="tags"><span class="tag">Tableau dashboards</span><span class="tag">Power BI</span><span class="tag">matplotlib and seaborn</span><span class="tag">Streamlit apps</span><span class="tag">Data storytelling</span><span class="tag">Business presentations</span></div></div>
+        <div class="sk"><h3>Tools &amp; workflow</h3><p class="used">Used in: All projects</p><div class="tags"><span class="tag">Git and GitHub</span><span class="tag">Excel and pivot tables</span><span class="tag">Google Sheets</span><span class="tag">Trello</span></div></div>
+        <div class="sk next"><h3>Learning next</h3><p class="used">December 2026 – January 2027</p><div class="tags"><span class="tag">BigQuery</span><span class="tag">Cloud data warehouses</span><span class="tag">Tableau certification</span></div></div>
+      </div>
+      <div class="cols">
+        <div><p class="kicker">Education</p><ul>
+          <li>Data Analytics (full-time programme)<span>Ironhack, Berlin · Sep – Nov 2026</span></li>
+          <li>B.Sc. Architectural Technology<span>Islamic Azad University, Arak · 2014</span></li></ul></div>
+        <div><p class="kicker">Languages</p><ul>
+          <li>English<span>Fluent</span></li>
+          <li>German<span>B1–B2, improving</span></li>
+          <li>Persian<span>Native</span></li></ul></div>
+        <div><p class="kicker">Domain</p><ul>
+          <li>Trust &amp; Safety</li><li>Fraud and scam review, identity verification</li><li>Quality assurance and data quality</li><li>Data confidentiality and information security (annual training)</li></ul></div>
+      </div>
+
+      <h2 style="margin-top:56px">Certificates &amp; achievements</h2>
+      <div class="certs">
+        <div class="cert big"><img src="img/onemind.jpg" alt="Certificate of Achievement, OneMind innovation program, awarded to Pariya Lakani by Majorel Berlin on 5 November 2021 for an implemented innovation idea" loading="lazy"><div><span class="who">Majorel Berlin · 5 Nov 2021</span><b>Certificate of Achievement, OneMind innovation program</b><p>Implemented innovation idea: a trend-escalation process I proposed, so emerging trends in live review queues reached the client faster. Rolled out across the organisation.</p></div></div>
+        <div class="cert"><img class="cimg" src="img/c-claude.jpg" alt="Real-World AI with Claude certificate" loading="lazy"><span class="who">AWIT, sponsored by Anthropic and 1Password · May 2026</span><b>Real-World AI with Claude</b><p>Specialization, 3 courses: AI fundamentals, collaboration and automation.</p></div>
+        <div class="cert"><img class="cimg" src="img/c-microsoft.jpg" alt="Coding and Automation for Data Analysis with Generative AI certificate" loading="lazy"><span class="who">Microsoft · Sep 2026</span><b>Coding and Automation for Data Analysis with Generative AI</b></div>
+        <div class="cert"><img class="cimg" src="img/c-ibm-sql.jpg" alt="Databases and SQL for Data Science with Python certificate" loading="lazy"><span class="who">IBM · Jul 2026</span><b>Databases and SQL for Data Science with Python</b></div>
+        <div class="cert"><img class="cimg" src="img/c-python.jpg" alt="IBM Python for Data Science and AI digital badge" loading="lazy"><span class="who">Coursera, authorised by IBM · Jun 2026</span><b>Python for Data Science and AI</b><p>IBM digital badge.</p></div>
+        <div class="cert"><img class="cimg" src="img/c-ibm-tools.jpg" alt="Essential Tools for Data Scientists: Git, Jupyter &amp; More certificate" loading="lazy"><span class="who">IBM · May 2026</span><b>Essential Tools for Data Scientists: Git, Jupyter &amp; More</b></div>
+        <div class="cert"><img class="cimg" src="img/c-powerbi.jpg" alt="Power BI from Scratch: Dashboards, Data Modeling &amp; Reports certificate" loading="lazy"><span class="who">Knowledge Accelerators · May 2026</span><b>Power BI from Scratch: Dashboards, Data Modeling &amp; Reports</b></div>
+        <div class="cert"><img class="cimg" src="img/c-google.jpg" alt="AI for Data Analysis certificate" loading="lazy"><span class="who">Google · May 2026</span><b>AI for Data Analysis</b></div>
+        <div class="cert"><span class="who">Ironhack Berlin · Nov 2026</span><b>Data Analytics programme, graduated</b><p>Full-time: SQL, Python, statistics, machine learning, Tableau, Power BI.</p></div>
+        <div class="cert wide"><div class="badges"><img src="img/b-leadership.jpg" alt="Majorel Certified: Leadership badge" loading="lazy"><img src="img/b-communication.jpg" alt="Majorel Certified: Communication at work badge" loading="lazy"><img src="img/b-selfdev.jpg" alt="Majorel Certified: Self-development badge" loading="lazy"></div><span class="who">Majorel · Jun – Sep 2023</span><b>Leadership, Communication at Work and Self-Development</b><p>Three 3-month modules: leadership and feedback culture, communication styles (DISA model), time and stress management.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="tab contact band">
+    <div class="wrap two">
+      <div>
+        <p class="kicker">Contact</p>
+        <h2 style="margin-top:8px">Let's talk</h2>
+        <p class="lead" style="margin-top:14px">I'm looking for a Data Analyst role in operations, quality, risk or customer analytics, in Berlin, Potsdam or remote in Germany. I'm available immediately and would be glad to talk.</p>
+        <div class="mail"><span id="mail">pariya.lakani14830@gmail.com</span><button class="btn ghost" id="copy" type="button">Copy email</button></div>
+      </div>
+      <div class="clinks">
+        <a href="https://www.linkedin.com/in/lakani-dataanalyst" target="_blank" rel="noopener">LinkedIn <span>/in/lakani-dataanalyst ↗</span></a>
+        <a href="https://github.com/pari14830" target="_blank" rel="noopener">GitHub <span>/pari14830 ↗</span></a>
+        <a href="https://public.tableau.com/app/profile/pariya.lakani" target="_blank" rel="noopener">Tableau Public <span>/pariya.lakani ↗</span></a>
+        <a href="cv/Pariya_Lakani_CV.pdf" target="_blank" rel="noopener" download>CV <span>PDF, 1 page ↓</span></a>
+      </div>
+    </div>
+  </section>
+  <section id="impressum" class="tab band">
+    <div class="wrap" style="max-width:760px">
+      <p class="kicker">Legal notice</p>
+      <h2 style="margin-top:8px">Impressum</h2>
+      <p style="margin-top:18px"><b>Angaben gemäß § 5 DDG</b><br>Pariya Lakani<br>Petzower Straße 11<br>14109 Berlin<br>E-Mail: pariya.lakani14830@gmail.com</p>
+      <p style="margin-top:14px"><b>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</b><br>Pariya Lakani, Anschrift wie oben</p>
+      <h2 style="margin-top:36px">Datenschutz</h2>
+      <p style="margin-top:18px">Diese Website ist eine private, nicht kommerzielle Bewerbungs- und Portfolioseite. Sie verwendet keine Cookies, kein Tracking und keine Analyse-Tools; Schriften werden lokal geladen.</p>
+      <p style="margin-top:14px">Die Website wird über GitHub Pages (GitHub Inc.) bereitgestellt. Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie die IP-Adresse, um die Seite auszuliefern und die Sicherheit zu gewährleisten. Weitere Informationen: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement ↗</a>.</p>
+      <p style="margin-top:14px">Wenn Sie mir per E-Mail schreiben, verwende ich Ihre Angaben nur, um Ihre Anfrage zu beantworten. Sie haben das Recht auf Auskunft, Berichtigung und Löschung Ihrer Daten; schreiben Sie mir dazu einfach eine E-Mail.</p>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 Pariya Lakani · Berlin · <a href="#impressum">Impressum &amp; Datenschutz</a></div></footer>
+
+<script>
+{
+  const data = [
+    ["Never arrived", 2284, 777, true],
+    ["Wrong item", 1720, 1651],
+    ["Other", 1000, 750],
+    ["Late delivery", 983, 315],
+    ["Misleading description", 791, 767],
+    ["Broken or damaged", 737, 700],
+    ["Poor quality", 724, 681],
+    ["Customer service", 521, 333]
+  ];
+  const max = Math.max(...data.map(d => d[1]));
+  const fmt = n => n.toLocaleString("en-US");
+  document.getElementById("chart").innerHTML = data.map(([label, total, onTime, flag]) => {
+    const on = (onTime / max * 100).toFixed(2);
+    const late = ((total - onTime) / max * 100).toFixed(2);
+    return '<div class="row' + (flag ? ' flag' : '') + '"><span class="k">' + label + '</span>' +
+      '<div class="track"><span class="on" style="width:' + on + '%"></span><span class="late" style="width:' + late + '%"></span></div>' +
+      '<span class="n">' + fmt(total) + '</span></div>';
+  }).join("");
+
+  const tabs = [...document.querySelectorAll(".tab")];
+  const links = [...document.querySelectorAll("nav.tabs a")];
+  const show = () => {
+    const want = (location.hash || "#home").slice(1);
+    const id = tabs.some(t => t.id === want) ? want : "home";
+    tabs.forEach(t => { t.hidden = t.id !== id; });
+    links.forEach(a => { if (a.getAttribute("href") === "#" + id) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+    window.scrollTo(0, 0);
+  };
+  window.addEventListener("hashchange", show);
+  show();
+
+  const btn = document.getElementById("copy");
+  btn.addEventListener("click", () => {
+    const text = document.getElementById("mail").textContent;
+    const select = () => {
+      const r = document.createRange(); r.selectNodeContents(document.getElementById("mail"));
+      const s = window.getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = "Selected";
+    };
+    try {
+      navigator.clipboard.writeText(text).then(() => { btn.textContent = "Copied"; setTimeout(() => { btn.textContent = "Copy email"; }, 1600); }, select);
+    } catch (e) { select(); }
+  });
+}
+</script>
+</body>
+</html>
