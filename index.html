@@ -44,7 +44,7 @@ nav{display:flex;gap:4px;flex-wrap:wrap}
 nav a{color:var(--muted);text-decoration:none;font-size:15px;padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
 nav a:hover{color:var(--ink)}
 nav a[aria-current=page]{color:var(--bg);background:var(--sky);font-weight:600}
-@media (max-width:760px){header .wrap{padding-block:8px}nav{width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}nav a{flex:none;font-size:14px;padding:8px 12px}}
+@media (max-width:760px){header .wrap{padding-block:8px}nav{width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:0;justify-content:space-between}nav a{flex:none;font-size:14px;padding:8px 8px}}
 .tab[hidden]{display:none!important}
 
 /* buttons */
@@ -205,7 +205,7 @@ footer a{color:inherit;text-underline-offset:3px}
       <a href="#home">Home</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
-      <a href="#skills">Skills &amp; certificates</a>
+      <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -217,7 +217,7 @@ footer a{color:inherit;text-underline-offset:3px}
     <div class="wrap">
       <div>
       <span class="status"><i></i>Open to Data Analyst roles · Berlin, Potsdam or remote in Germany</span>
-      <h1>Data Analyst with 8 years of turning operations data into decisions.</h1>
+      <h1>From quality analyst to data analyst: 8 years of finding why KPIs move.</h1>
       <p class="role">Operations, quality and risk analytics · SQL · Python · Tableau · Power BI</p>
       <p class="lead">I find out why KPIs move (accuracy, fraud, delivery times, customer reviews) and turn the answer into actions teams can take. More than eight years in operations, now with SQL, Python, dashboards and AI tools.</p>
       <div class="btns">
@@ -271,7 +271,7 @@ footer a{color:inherit;text-underline-offset:3px}
       <div>
         <p><strong>Who I am.</strong> For 8 years I worked in Trust &amp; Safety operations at TP (formerly Majorel / Arvato) in Berlin, the teams that review content and accounts for a global social media platform. I moved from content moderator to subject matter expert to quality analyst. As a quality analyst I measured and improved the accuracy of decisions made by 170+ people: tracking KPIs, finding why accuracy dropped, and presenting the fixes to management.</p>
         <p><strong>Why data analytics.</strong> The part of my job I enjoyed most was the analysis: finding the pattern behind a number and convincing people with evidence. In 2026 I completed a full-time data analytics programme in Berlin to do this with professional tools: SQL, Python, statistics, machine learning, Tableau and Power BI.</p>
-        <p><strong>What I'm looking for.</strong> A Data Analyst role in operations, quality, risk or customer analytics, where knowing how operations really work is an advantage. Berlin or remote in Germany.</p>
+        <p><strong>What I'm looking for.</strong> A Data Analyst role in operations, quality, risk or customer analytics, where knowing how operations really work is an advantage. Berlin, Potsdam or remote in Germany.</p>
         <dl class="facts">
           <dt>Based in</dt><dd>Berlin, Germany</dd>
           <dt>Looking for</dt><dd>Data Analyst: operations, quality, risk or customer analytics</dd>
@@ -285,7 +285,7 @@ footer a{color:inherit;text-underline-offset:3px}
   <section id="experience" class="tab band">
     <div class="wrap">
       <p class="kicker">Experience</p>
-      <h2 style="margin-top:8px">8+ years with data in operations</h2>
+      <h2 style="margin-top:8px">8+ years in operations, 7 as a Quality Analyst</h2>
 
       <p class="ladder" aria-label="Career progression"><span>Content Moderator<small>2017</small></span><i>→</i><span>Subject Matter Expert<small>2018</small></span><i>→</i><span>Quality Analyst<small>2019–2026</small></span></p>
 
@@ -438,6 +438,17 @@ footer a{color:inherit;text-underline-offset:3px}
           <div class="links"><a href="https://github.com/pari14830/youtube-analytics-audience-engagement" target="_blank" rel="noopener">GitHub ↗</a></div>
         </article>
 
+        <article class="card" style="border-style:dashed">
+          <p class="meta">In progress · Python · SQL (BigQuery) · Power BI · Dec 2026</p>
+          <h3>Twitter customer support: where does response time break down?</h3>
+          <dl>
+            <div><dt>Question</dt><dd>Which brands, weekdays and hours have the slowest first response across ~3M public support tweets, and where should an operations manager investigate first?</dd></div>
+            <div><dt>Approach</dt><dd>Median and P90 first-response time, DM-handoff rate and conversation depth, combined into a transparent scorecard. Python for cleaning, SQL (BigQuery) with CTEs and window functions for the KPIs, and a Power BI dashboard.</dd></div>
+            <div><dt>Status</dt><dd>Expected mid-December 2026.</dd></div>
+          </dl>
+          <div class="tags"><span class="tag">SQL</span><span class="tag">BigQuery</span><span class="tag">Window functions</span><span class="tag">Python</span><span class="tag">Power BI</span></div>
+        </article>
+
       </div>
     </div>
   </section>
@@ -447,13 +458,13 @@ footer a{color:inherit;text-underline-offset:3px}
       <p class="kicker">Skills &amp; certificates</p>
       <h2 style="margin-top:8px">Toolkit</h2>
       <div class="skills">
-        <div class="sk"><h3>Analysis &amp; statistics</h3><p class="used">Used in: Olist, Vanguard, YouTube</p><div class="tags"><span class="tag">KPI reporting</span><span class="tag">Root-cause analysis</span><span class="tag">Exploratory data analysis</span><span class="tag">Univariate and bivariate analysis</span><span class="tag">Correlation analysis</span><span class="tag">Hypothesis testing (chi-square, t-tests)</span><span class="tag">Effect size (Cramér's V)</span><span class="tag">A/B testing</span><span class="tag">Probability basics</span></div></div>
-        <div class="sk"><h3>SQL</h3><p class="used">Used in: Olist, Vanguard</p><div class="tags"><span class="tag">MySQL</span><span class="tag">SQLite</span><span class="tag">Joins</span><span class="tag">Aggregations</span><span class="tag">Subqueries</span><span class="tag">CTEs</span><span class="tag">Temp tables and views</span><span class="tag">Window functions</span><span class="tag">SQL from Python (SQLAlchemy)</span></div></div>
-        <div class="sk"><h3>Python &amp; data wrangling</h3><p class="used">Used in: All projects</p><div class="tags"><span class="tag">pandas</span><span class="tag">NumPy</span><span class="tag">Data cleaning</span><span class="tag">Merging and reshaping data</span><span class="tag">Aggregation</span><span class="tag">REST APIs with pagination</span><span class="tag">Web scraping</span><span class="tag">Jupyter</span></div></div>
+        <div class="sk"><h3>Analysis &amp; statistics</h3><p class="used">Used in: Olist, Vanguard, YouTube</p><div class="tags"><span class="tag">KPI reporting</span><span class="tag">Root-cause analysis</span><span class="tag">Exploratory data analysis</span><span class="tag">Univariate and bivariate analysis</span><span class="tag">Correlation analysis</span><span class="tag">Hypothesis testing (chi-square, t-tests)</span><span class="tag">Effect size (Cramér's V)</span><span class="tag">A/B testing</span></div></div>
+        <div class="sk"><h3>SQL</h3><p class="used">Used in: Olist · Twitter project (in progress)</p><div class="tags"><span class="tag">MySQL</span><span class="tag">BigQuery (in progress)</span><span class="tag">Joins</span><span class="tag">Aggregations</span><span class="tag">Subqueries</span><span class="tag">CTEs</span><span class="tag">Window functions</span><span class="tag">SQL from Python (SQLAlchemy)</span></div></div>
+        <div class="sk"><h3>Python &amp; data wrangling</h3><p class="used">Used in: All projects</p><div class="tags"><span class="tag">pandas</span><span class="tag">NumPy</span><span class="tag">Data cleaning</span><span class="tag">Merging and reshaping data</span><span class="tag">Aggregation</span><span class="tag">REST APIs with pagination</span><span class="tag">Web scraping</span></div></div>
         <div class="sk"><h3>Machine learning</h3><p class="used">Used in: Olist, Fraud, Vibe Finder</p><div class="tags"><span class="tag">Classification</span><span class="tag">Feature engineering</span><span class="tag">Imbalanced data (class weights, oversampling)</span><span class="tag">Precision, recall, F1</span><span class="tag">Hyperparameter tuning</span><span class="tag">Ensembles (Random Forest, Gradient Boosting)</span><span class="tag">Clustering (K-Means, DBSCAN, agglomerative)</span><span class="tag">scikit-learn</span></div></div>
         <div class="sk"><h3>AI &amp; LLMs</h3><p class="used">Used in: Olist</p><div class="tags"><span class="tag">LLM classification with structured output (Pydantic)</span><span class="tag">Semantic search (RAG) with Sentence Transformers and Chroma</span><span class="tag">AI agents with tool calling</span><span class="tag">Prompt design</span></div></div>
         <div class="sk"><h3>Visualisation &amp; storytelling</h3><p class="used">Used in: Olist, Vanguard, Vibe Finder</p><div class="tags"><span class="tag">Tableau dashboards</span><span class="tag">Power BI</span><span class="tag">matplotlib and seaborn</span><span class="tag">Streamlit apps</span><span class="tag">Data storytelling</span><span class="tag">Business presentations</span></div></div>
-        <div class="sk"><h3>Tools &amp; workflow</h3><p class="used">Used in: All projects</p><div class="tags"><span class="tag">Git and GitHub</span><span class="tag">Excel and pivot tables</span><span class="tag">Google Sheets</span><span class="tag">Trello</span></div></div>
+        <div class="sk"><h3>Tools &amp; workflow</h3><p class="used">Used in: All projects</p><div class="tags"><span class="tag">Git and GitHub</span><span class="tag">Excel and pivot tables</span><span class="tag">Google Sheets</span></div></div>
         <div class="sk next"><h3>Learning next</h3><p class="used">December 2026 – January 2027</p><div class="tags"><span class="tag">BigQuery</span><span class="tag">Cloud data warehouses</span><span class="tag">Tableau certification</span></div></div>
       </div>
       <div class="cols">
