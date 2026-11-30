@@ -257,7 +257,7 @@ footer a{color:inherit;text-underline-offset:3px}
       </div>
       <div class="legend" aria-hidden="true"><span><b style="background:var(--sky)"></b>On-time orders</span><span><b style="background:var(--pink)"></b>Late orders</span></div>
       <div class="chart" id="chart" role="img" aria-label="Negative reviews by complaint type, split into on-time and late orders"></div>
-      <p class="note">Counts of negative reviews by complaint type, from LLM classification of Portuguese comments. On-time shares rounded. "Never arrived": 764 of these were on orders marked delivered on time, and 96% of those reviews were written after the recorded delivery date.</p>
+      <p class="note">Counts of negative reviews by complaint type, from LLM classification of Portuguese comments. On-time shares rounded. "Never arrived": 794 of these were on orders marked delivered on time, and 764 of those reviews (96%) were written after the recorded delivery date.</p>
     </div>
   </section>
 
@@ -370,8 +370,8 @@ footer a{color:inherit;text-underline-offset:3px}
             <p class="meta">E-commerce · individual project · Nov 2026</p>
             <h3>Olist: why do customers leave bad reviews?</h3>
             <dl>
-              <div class="result"><dt>Result</dt><dd><strong>Late orders: 62.4% negative vs. 8.7% on time.</strong> But 66% of negative reviews came from on-time orders, mostly wrong items, misleading descriptions and damage. <strong>764 orders marked delivered on time</strong> had "never arrived" complaints, 96% of them written after the recorded delivery date: an audit case for tracking.</dd></div>
-                <div class="rec"><dt>Recommendation</dt><dd>Cut delays over 3 days, send review requests only after delivery, audit the 764 "phantom" orders, and tighten seller listing checks for on-time product complaints.</dd></div>
+              <div class="result"><dt>Result</dt><dd><strong>Late orders: 62.4% negative vs. 8.7% on time.</strong> But 66% of negative reviews came from on-time orders, mostly wrong items, misleading descriptions and damage. <strong>794 orders marked delivered on time</strong> had "never arrived" complaints; 764 of those reviews (96%) were written after the recorded delivery date: an audit case for tracking.</dd></div>
+                <div class="rec"><dt>Recommendation</dt><dd>Cut delays over 3 days, send review requests only after delivery, audit the 794 "phantom" orders, and tighten seller listing checks for on-time product complaints.</dd></div>
               <div><dt>Question</dt><dd>A Brazilian marketplace wants fewer negative reviews. Should it invest in logistics, sellers or product moderation first?</dd></div>
               <div><dt>What I did</dt><dd>Joined 94,563 orders in MySQL, tested drivers in Python, built Power BI and Tableau dashboards and a risk model, then classified 8,760 Portuguese review comments with an LLM and built a semantic-search agent over them.</dd></div>
               <div><dt>Limitation</dt><dd>Classification checked on 18 hand-translated samples (18/18 correct): a sanity check, not production scale. Results show associations, not causes.</dd></div>
@@ -530,7 +530,7 @@ footer a{color:inherit;text-underline-offset:3px}
 <script>
 {
   const data = [
-    ["Never arrived", 2284, 777, true],
+    ["Never arrived", 2284, 794, true],
     ["Wrong item", 1720, 1651],
     ["Other", 1000, 750],
     ["Late delivery", 983, 315],
