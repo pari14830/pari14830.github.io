@@ -393,18 +393,18 @@ nav a{white-space:nowrap}
         </article>
 
         <article class="card">
-          <figure class="shot"><img class="fit" src="twitter-dashboard.jpg" alt="Power BI overview dashboard: 1,164,365 answered customer tweets, median first response 19 minutes, P90 472 minutes, 69% answered within 60 minutes, 362,348 waited longer, DM share 27.6%, response-time histogram, top 10 brands and daily volume" loading="lazy"><figcaption>Power BI dashboard: overview page</figcaption></figure>
+          <figure class="shot"><img class="fit" src="twitter-dashboard.jpg" alt="Power BI brand performance page: priority list of brands with under 50% answered within 60 minutes, ranked by answered tweets waiting over 60 minutes (AppleSupport 57,447, British_Airways 19,998, Tesco 15,848, hulu_support 14,768), brand scorecard and where to investigate first" loading="lazy"><figcaption>Power BI dashboard: priority list (page 3 of 3)</figcaption></figure>
           <p class="meta">Customer operations · SQL · individual project · Dec 2026</p>
           <h3>Twitter customer support: where does response time break down?</h3>
           <dl>
-            <div class="result"><dt>Result</dt><dd><strong>Median first reply 19 min, but the slowest 10% waited 472+ min.</strong> AppleSupport alone had 57,447 answered tweets waiting over an hour. The slow tail is worst at night (UTC) and at weekends (P90 613–664 min vs. 362–487 on weekdays), not in the busiest hours.</dd></div>
+            <div class="result"><dt>Result</dt><dd><strong>A healthy 19-minute median hid a long tail: 1 in 10 customers waited about 8 hours or more.</strong> AppleSupport alone had 57,447 answered tweets waiting over an hour; if it reached the overall average (69% within an hour instead of 46%), about 24,000 fewer customers would have waited that long.</dd></div>
             <div class="rec"><dt>Recommendation</dt><dd>Investigate AppleSupport first, then British_Airways, Tesco and hulu_support; check night and weekend coverage against the brands' own rosters before moving staff.</dd></div>
             <div><dt>Question</dt><dd>A support operations manager wants to know where first-response time breaks down on Twitter, and where to investigate first.</dd></div>
-            <div><dt>What I did</dt><dd>Audited 2.8M tweets in Python, then built one row per answered customer tweet (1,164,365) in BigQuery with self-joins, CTEs and ROW_NUMBER; compared median and P90 by brand, hour and weekday, ran a robustness check on thread openers only, and built a 3-page Power BI dashboard with a priority list.</dd></div>
+            <div><dt>What I did</dt><dd>Audited 2.8M tweets in Python, then built one row per answered customer tweet (1,164,365) in BigQuery with self-joins, CTEs and ROW_NUMBER; compared median and P90 by brand, hour and weekday (the slow tail is worst at night and at weekends), ran a robustness check on thread openers only, and built a 3-page Power BI dashboard with a priority list.</dd></div>
             <div><dt>Limitation</dt><dd>Public tweets from 2017 only: no DMs, resolution or staffing data, and hours are in UTC. The patterns show where to look, not why.</dd></div>
           </dl>
           <div class="tags"><span class="tag">SQL</span><span class="tag">BigQuery</span><span class="tag">CTEs</span><span class="tag">Window functions</span><span class="tag">Python</span><span class="tag">Power BI</span></div>
-          <div class="links"><a href="https://github.com/pari14830/twitter-support-response-analysis" target="_blank" rel="noopener">GitHub ↗</a></div>
+          <div class="links"><a href="https://github.com/pari14830/twitter-support-response-analysis#dashboard" target="_blank" rel="noopener">Dashboard (3 pages) ↗</a><a href="https://github.com/pari14830/twitter-support-response-analysis" target="_blank" rel="noopener">GitHub ↗</a></div>
         </article>
 
         <article class="card">
