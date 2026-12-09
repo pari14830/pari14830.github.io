@@ -393,6 +393,21 @@ nav a{white-space:nowrap}
         </article>
 
         <article class="card">
+          <figure class="shot"><img class="fit" src="twitter-dashboard.jpg" alt="Power BI overview dashboard: 1,164,365 answered customer tweets, median first response 19 minutes, P90 472 minutes, 69% answered within 60 minutes, 362,348 waited longer, DM share 27.6%, response-time histogram, top 10 brands and daily volume" loading="lazy"><figcaption>Power BI dashboard: overview page</figcaption></figure>
+          <p class="meta">Customer operations · SQL · individual project · Dec 2026</p>
+          <h3>Twitter customer support: where does response time break down?</h3>
+          <dl>
+            <div class="result"><dt>Result</dt><dd><strong>Median first reply 19 min, but the slowest 10% waited 472+ min.</strong> AppleSupport alone had 57,447 answered tweets waiting over an hour. The slow tail is worst at night (UTC) and at weekends (P90 613–664 min vs. 362–487 on weekdays), not in the busiest hours.</dd></div>
+            <div class="rec"><dt>Recommendation</dt><dd>Investigate AppleSupport first, then British_Airways, Tesco and hulu_support; check night and weekend coverage against the brands' own rosters before moving staff.</dd></div>
+            <div><dt>Question</dt><dd>A support operations manager wants to know where first-response time breaks down on Twitter, and where to investigate first.</dd></div>
+            <div><dt>What I did</dt><dd>Audited 2.8M tweets in Python, then built one row per answered customer tweet (1,164,365) in BigQuery with self-joins, CTEs and ROW_NUMBER; compared median and P90 by brand, hour and weekday, ran a robustness check on thread openers only, and built a 3-page Power BI dashboard with a priority list.</dd></div>
+            <div><dt>Limitation</dt><dd>Public tweets from 2017 only: no DMs, resolution or staffing data, and hours are in UTC. The patterns show where to look, not why.</dd></div>
+          </dl>
+          <div class="tags"><span class="tag">SQL</span><span class="tag">BigQuery</span><span class="tag">CTEs</span><span class="tag">Window functions</span><span class="tag">Python</span><span class="tag">Power BI</span></div>
+          <div class="links"><a href="https://github.com/pari14830/twitter-support-response-analysis" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+
+        <article class="card">
           <figure class="shot"><img class="fit" src="fraud.jpg" alt="Confusion matrix of the Decision Tree on 200,000 test transactions: 182,517 true negatives, 2 false positives, 0 false negatives, 17,481 true positives" loading="lazy"><figcaption>Confusion matrix, best model</figcaption></figure>
           <p class="meta">Fraud · machine learning · Oct 2026</p>
           <h3>Credit card fraud detection</h3>
@@ -449,16 +464,6 @@ nav a{white-space:nowrap}
           <div class="links"><a href="https://github.com/pari14830/youtube-analytics-audience-engagement" target="_blank" rel="noopener">GitHub ↗</a></div>
         </article>
 
-        <article class="card" style="border-style:dashed">
-          <p class="meta">In progress · Python · SQL (BigQuery) · Power BI · Dec 2026</p>
-          <h3>Twitter customer support: where does response time break down?</h3>
-          <dl>
-            <div><dt>Question</dt><dd>Which brands, weekdays and hours have the slowest first response across ~3M public support tweets, and where should an operations manager investigate first?</dd></div>
-            <div><dt>Approach</dt><dd>Median and P90 first-response time, DM-handoff rate and conversation depth, combined into a transparent scorecard. Python for cleaning, SQL (BigQuery) with CTEs and window functions for the KPIs, and a Power BI dashboard.</dd></div>
-            <div><dt>Status</dt><dd>Expected mid-December 2026.</dd></div>
-          </dl>
-          <div class="tags"><span class="tag">SQL</span><span class="tag">BigQuery</span><span class="tag">Window functions</span><span class="tag">Python</span><span class="tag">Power BI</span></div>
-        </article>
 
       </div>
     </div>
@@ -469,14 +474,14 @@ nav a{white-space:nowrap}
       <p class="kicker">Skills &amp; certificates</p>
       <h2 style="margin-top:8px">Toolkit</h2>
       <div class="skills">
-        <div class="sk"><h3>Analysis &amp; statistics</h3><p class="used">Used in: Olist, Vanguard, YouTube</p><div class="tags"><span class="tag">KPI reporting</span><span class="tag">Root-cause analysis</span><span class="tag">Exploratory data analysis</span><span class="tag">Univariate and bivariate analysis</span><span class="tag">Correlation analysis</span><span class="tag">Hypothesis testing (chi-square, t-tests)</span><span class="tag">Effect size (Cramér's V)</span><span class="tag">A/B testing</span></div></div>
-        <div class="sk"><h3>SQL</h3><p class="used">Used in: Olist · Twitter project (in progress)</p><div class="tags"><span class="tag">MySQL</span><span class="tag">BigQuery (in progress)</span><span class="tag">Joins</span><span class="tag">Aggregations</span><span class="tag">Subqueries</span><span class="tag">CTEs</span><span class="tag">Window functions</span><span class="tag">SQL from Python (SQLAlchemy)</span></div></div>
+        <div class="sk"><h3>Analysis &amp; statistics</h3><p class="used">Used in: Olist, Twitter support, Vanguard, YouTube</p><div class="tags"><span class="tag">KPI reporting</span><span class="tag">Root-cause analysis</span><span class="tag">Exploratory data analysis</span><span class="tag">Univariate and bivariate analysis</span><span class="tag">Correlation analysis</span><span class="tag">Hypothesis testing (chi-square, t-tests)</span><span class="tag">Effect size (Cramér's V)</span><span class="tag">A/B testing</span></div></div>
+        <div class="sk"><h3>SQL</h3><p class="used">Used in: Olist · Twitter support</p><div class="tags"><span class="tag">MySQL</span><span class="tag">BigQuery</span><span class="tag">Joins</span><span class="tag">Aggregations</span><span class="tag">Subqueries</span><span class="tag">CTEs</span><span class="tag">Window functions</span><span class="tag">SQL from Python (SQLAlchemy)</span></div></div>
         <div class="sk"><h3>Python &amp; data wrangling</h3><p class="used">Used in: All projects</p><div class="tags"><span class="tag">pandas</span><span class="tag">NumPy</span><span class="tag">Data cleaning</span><span class="tag">Merging and reshaping data</span><span class="tag">Aggregation</span><span class="tag">REST APIs with pagination</span><span class="tag">Web scraping</span></div></div>
         <div class="sk"><h3>Machine learning</h3><p class="used">Used in: Olist, Fraud, Vibe Finder</p><div class="tags"><span class="tag">Classification</span><span class="tag">Feature engineering</span><span class="tag">Imbalanced data (class weights, oversampling)</span><span class="tag">Precision, recall, F1</span><span class="tag">Hyperparameter tuning</span><span class="tag">Ensembles (Random Forest, Gradient Boosting)</span><span class="tag">Clustering (K-Means, DBSCAN, agglomerative)</span><span class="tag">scikit-learn</span></div></div>
         <div class="sk"><h3>AI &amp; LLMs</h3><p class="used">Used in: Olist</p><div class="tags"><span class="tag">LLM classification with structured output (Pydantic)</span><span class="tag">Semantic search (RAG) with Sentence Transformers and Chroma</span><span class="tag">AI agents with tool calling</span><span class="tag">Prompt design</span></div></div>
-        <div class="sk"><h3>Visualisation &amp; storytelling</h3><p class="used">Used in: Olist, Vanguard, Vibe Finder</p><div class="tags"><span class="tag">Tableau dashboards</span><span class="tag">Power BI</span><span class="tag">matplotlib and seaborn</span><span class="tag">Streamlit apps</span><span class="tag">Data storytelling</span><span class="tag">Business presentations</span></div></div>
+        <div class="sk"><h3>Visualisation &amp; storytelling</h3><p class="used">Used in: Olist, Twitter support, Vanguard, Vibe Finder</p><div class="tags"><span class="tag">Tableau dashboards</span><span class="tag">Power BI (data model, measures)</span><span class="tag">matplotlib and seaborn</span><span class="tag">Streamlit apps</span><span class="tag">Data storytelling</span><span class="tag">Business presentations</span></div></div>
         <div class="sk"><h3>Tools &amp; workflow</h3><p class="used">Used in: All projects</p><div class="tags"><span class="tag">Git and GitHub</span><span class="tag">Excel and pivot tables</span><span class="tag">Google Sheets</span></div></div>
-        <div class="sk next"><h3>Learning next</h3><p class="used">December 2026 – January 2027</p><div class="tags"><span class="tag">BigQuery</span><span class="tag">Cloud data warehouses</span><span class="tag">Tableau certification</span></div></div>
+        <div class="sk next"><h3>Learning next</h3><p class="used">December 2026 – January 2027</p><div class="tags"><span class="tag">Product analytics (funnels, retention)</span><span class="tag">GA4 event data</span><span class="tag">Regression</span><span class="tag">Tableau certification</span></div></div>
       </div>
       <div class="cols">
         <div><p class="kicker">Education</p><ul>
