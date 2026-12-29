@@ -463,11 +463,11 @@ nav a{white-space:nowrap}
           <p class="meta">Music · clustering · Nov 2026</p>
           <h3>Vibe Finder: songs that sound alike</h3>
           <dl>
-            <div class="result"><dt>Result</dt><dd><strong>39% of recommendations match the genre vs. 8% for random picks</strong>, about 5× better, although the model never saw genre.</dd></div>
+            <div class="result"><dt>Result</dt><dd><strong>35% of the closest matches share the genre vs. 8% for random picks</strong>, about 4.5× better, although the model never saw genre.</dd></div>
                 <div class="rec"><dt>Recommendation</dt><dd>Offer sound-based recommendations next to taste-based ones; next step is to combine both signals.</dd></div>
             <div><dt>Question</dt><dd>A music platform recommends by user taste. Can it also recommend songs by how they sound?</dd></div>
-            <div><dt>What I did</dt><dd>Scraped the Billboard Hot 100, collected 9 audio features for 1,365 songs via the Deezer and ReccoBeats APIs, compared K-Means, agglomerative clustering and DBSCAN, and built a Streamlit app.</dd></div>
-            <div><dt>Limitation</dt><dd>Metrics favour 3 clusters, but 3 groups are too broad to recommend from, so 7 was a business choice.</dd></div>
+            <div><dt>What I did</dt><dd>Scraped the Billboard Hot 100, collected 9 audio features for 1,265 songs via the Deezer and ReccoBeats APIs (after removing 100 audio-drama tracks that were mislabelled as funk), compared K-Means, agglomerative clustering and DBSCAN, and built a Streamlit app with AI-assisted coding (code reviewed and tested).</dd></div>
+            <div><dt>Limitation</dt><dd>The metrics gave no single best number of clusters, so I chose 7 for more specific vibes. Genre is only a stand-in for a good match.</dd></div>
           </dl>
           <div class="tags"><span class="tag">Python</span><span class="tag">Web scraping</span><span class="tag">APIs</span><span class="tag">scikit-learn</span><span class="tag">Streamlit</span></div>
           <div class="links"><a href="https://vibe-finder.streamlit.app/" target="_blank" rel="noopener">Live app ↗</a><a href="https://github.com/pari14830/vibe-finder-song-recommender" target="_blank" rel="noopener">GitHub ↗</a></div>

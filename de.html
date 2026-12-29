@@ -463,11 +463,11 @@ nav a{white-space:nowrap}
           <p class="meta">Musik · Clustering · 11/2026</p>
           <h3>Vibe Finder: Songs, die ähnlich klingen</h3>
           <dl>
-            <div class="result"><dt>Ergebnis</dt><dd><strong>39 % der Empfehlungen passen zum Genre vs. 8 % bei zufälliger Auswahl</strong>, etwa 5-mal besser, obwohl das Modell das Genre nie gesehen hat.</dd></div>
+            <div class="result"><dt>Ergebnis</dt><dd><strong>35 % der nächsten Treffer passen zum Genre vs. 8 % bei zufälliger Auswahl</strong>, etwa 4,5-mal besser, obwohl das Modell das Genre nie gesehen hat.</dd></div>
                 <div class="rec"><dt>Empfehlung</dt><dd>Klangbasierte Empfehlungen neben geschmacksbasierten anbieten; nächster Schritt ist, beide Signale zu kombinieren.</dd></div>
             <div><dt>Frage</dt><dd>Eine Musikplattform empfiehlt nach Nutzergeschmack. Kann sie Songs auch danach empfehlen, wie sie klingen?</dd></div>
-            <div><dt>Mein Vorgehen</dt><dd>Die Billboard Hot 100 per Web Scraping erfasst, über die Deezer- und ReccoBeats-APIs 9 Audiomerkmale für 1.365 Songs gesammelt, K-Means, agglomeratives Clustering und DBSCAN verglichen und eine Streamlit-App gebaut.</dd></div>
-            <div><dt>Einschränkung</dt><dd>Die Metriken sprechen für 3 Cluster, aber 3 Gruppen sind für Empfehlungen zu grob, daher waren 7 eine geschäftliche Entscheidung.</dd></div>
+            <div><dt>Mein Vorgehen</dt><dd>Die Billboard Hot 100 per Web Scraping erfasst, über die Deezer- und ReccoBeats-APIs 9 Audiomerkmale für 1.265 Songs gesammelt (nach Entfernen von 100 Hörspiel-Titeln, die fälschlich als Funk eingeordnet waren), K-Means, agglomeratives Clustering und DBSCAN verglichen und eine Streamlit-App mit KI-gestützter Programmierung gebaut (Code geprüft und getestet).</dd></div>
+            <div><dt>Einschränkung</dt><dd>Die Metriken zeigen keine eindeutig beste Clusterzahl, daher habe ich 7 für spezifischere Stimmungen gewählt. Das Genre ist nur ein Ersatzmaß für einen guten Treffer.</dd></div>
           </dl>
           <div class="tags"><span class="tag">Python</span><span class="tag">Web Scraping</span><span class="tag">APIs</span><span class="tag">scikit-learn</span><span class="tag">Streamlit</span></div>
           <div class="links"><a href="https://vibe-finder.streamlit.app/" target="_blank" rel="noopener">Live-App ↗</a><a href="https://github.com/pari14830/vibe-finder-song-recommender" target="_blank" rel="noopener">GitHub ↗</a></div>
